@@ -26,10 +26,10 @@ Curso em 22 aulas. A primeira parte apresenta os conceitos e a história da crip
 | 11 | [Algoritmo da divisão, mdc e mmc](aula-11-algoritmo-divisao) |
 | 12 | [Algoritmo de Euclides](aula-12-algoritmo-euclides) |
 | 13 | [Crivo de Eratóstenes e distribuição dos primos](aula-13-crivo-primos) |
-| 14 | Aritmética modular: congruências |
-| 15 | Operações com classes de congruência |
-| 16 | Divisão modular |
-| 17 | Teorema de Fermat |
+| 14 | [Aritmética modular: congruências](aula-14-aritmetica-modular) |
+| 15 | [Operações com classes de congruência](aula-15-classes-congruencia) |
+| 16 | [Divisão modular](aula-16-divisao-modular) |
+| 17 | [Teorema de Fermat](aula-17-teorema-fermat) |
 | 18 | Testes de primalidade de Fermat e de Miller-Rabin |
 | 19 | Teorema de Euler |
 | 20 | Teorema chinês dos restos |

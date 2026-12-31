@@ -169,4 +169,4 @@ $`\sqrt{10^{40}}=10^{20}`$ divisões, ou $`10^{11}`$ s: mais de 3 mil anos. Mesm
 
 [`aula13.py`](aula13.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 12](../aula-12-algoritmo-euclides) | [Início](../README.md)
+[Aula 12](../aula-12-algoritmo-euclides) | [Início](../README.md) | [Aula 14](../aula-14-aritmetica-modular)
