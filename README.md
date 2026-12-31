@@ -30,16 +30,16 @@ Curso em 22 aulas. A primeira parte apresenta os conceitos e a história da crip
 | 15 | [Operações com classes de congruência](aula-15-classes-congruencia) |
 | 16 | [Divisão modular](aula-16-divisao-modular) |
 | 17 | [Teorema de Fermat](aula-17-teorema-fermat) |
-| 18 | Testes de primalidade de Fermat e de Miller-Rabin |
-| 19 | Teorema de Euler |
-| 20 | Teorema chinês dos restos |
+| 18 | [Testes de primalidade de Fermat e de Miller-Rabin](aula-18-testes-primalidade) |
+| 19 | [Teorema de Euler](aula-19-teorema-euler) |
+| 20 | [Teorema chinês dos restos](aula-20-teorema-chines) |
 
 ## Parte 3 – Criptografia de chave pública
 
 | Aula | Assunto |
 |---|---|
-| 21 | RSA |
-| 22 | Logaritmo discreto e troca de chaves |
+| 21 | [RSA](aula-21-rsa) |
+| 22 | [Logaritmo discreto e troca de chaves](aula-22-logaritmo-discreto) |
 
 ## Como estudar
 

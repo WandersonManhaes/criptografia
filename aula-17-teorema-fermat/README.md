@@ -165,4 +165,4 @@ Procure $`d`$ com $`7d\equiv1\pmod{10}`$: $`d=3`$. Então $`x\equiv x^{21}=(x^7)
 
 [`aula17.py`](aula17.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 16](../aula-16-divisao-modular) | [Início](../README.md)
+[Aula 16](../aula-16-divisao-modular) | [Início](../README.md) | [Aula 18](../aula-18-testes-primalidade)
