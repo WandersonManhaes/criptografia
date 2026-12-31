@@ -178,4 +178,4 @@ $`86\,400`$, menos que $`2^{17}`$. O algoritmo é ótimo. A falha está na gera�
 
 [`aula04.py`](aula04.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 3](../aula-03-servicos-seguranca) | [Início](../README.md)
+[Aula 3](../aula-03-servicos-seguranca) | [Início](../README.md) | [Aula 5](../aula-05-antiguidade)

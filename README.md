@@ -12,11 +12,11 @@ Curso em 22 aulas. A primeira parte apresenta os conceitos e a história da crip
 | 2 | [Ataques a sistemas](aula-02-ataques) |
 | 3 | [Serviços de segurança](aula-03-servicos-seguranca) |
 | 4 | [Modelo de segurança em rede](aula-04-modelo-seguranca) |
-| 5 | Criptografia na Antiguidade: Cítala e César |
-| 6 | Idade Média: cifras monoalfabéticas e análise de frequências |
-| 7 | Idade Moderna: cifras homofônicas e de Vigenère |
-| 8 | Século XX: máquinas, sigilo perfeito e cifras de bloco |
-| 9 | Atualidade: chave pública, assinaturas e certificados |
+| 5 | [Criptografia na Antiguidade: Cítala e César](aula-05-antiguidade) |
+| 6 | [Idade Média: cifras monoalfabéticas e análise de frequências](aula-06-idade-media) |
+| 7 | [Idade Moderna: cifras homofônicas e de Vigenère](aula-07-idade-moderna) |
+| 8 | [Século XX: máquinas, sigilo perfeito e cifras de bloco](aula-08-seculo-xx) |
+| 9 | [Atualidade: chave pública, assinaturas e certificados](aula-09-atualidade) |
 
 ## Parte 2 – Teoria dos Números
 
