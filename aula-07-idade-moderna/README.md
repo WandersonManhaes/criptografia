@@ -58,7 +58,7 @@ Por séculos, foi chamada de *le chiffre indéchiffrable*, a cifra indecifrável
 
 ## 4. Como ela cai
 
-Tudo se resume a descobrir **$`n`$**, o tamanho da chave. Conhecido $`n`$, separam-se as letras em $`n`$ grupos: a 1ª, a $`(n+1)`$ª, a $`(2n+1)`$ª... Cada grupo é uma **cifra de César**, que se quebra por frequências.
+Tudo se resume a descobrir o tamanho $`n`$ da chave. Conhecido $`n`$, separam-se as letras em $`n`$ grupos: as letras de posições $`1`$, $`n+1`$, $`2n+1`$, ... formam o primeiro, e assim por diante. Cada grupo é uma **cifra de César**, que se quebra por frequências.
 
 ### Exame de Kasiski
 

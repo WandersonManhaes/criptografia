@@ -123,7 +123,7 @@ $`\bar1=\bar6`$ em $`\mathbb Z_5`$, mas $`1\equiv1`$ e $`6\equiv0\pmod3`$. O val
 ## 6. Erros comuns
 
 - **Tratar $`\bar a`$ como um número.** É um conjunto infinito. O número é só um representante.
-- **Concluir $`\bar a=\bar0`$ ou $`\bar b=\bar0`$ de $`\bar a\bar b=\bar0`$** sem $`n`$ primo.
+- **Concluir, sem $`n`$ primo,** que $`\bar a\bar b=\bar0`$ dá $`\bar a=\bar0`$ ou $`\bar b=\bar0`$.
 - **Definir algo por representantes sem verificar a independência.**
 - **Achar que simétrica e transitiva implicam reflexiva.** Ver a Questão 8.
 
@@ -150,7 +150,7 @@ $`\bar1=\bar6`$ em $`\mathbb Z_5`$, mas $`1\equiv1`$ e $`6\equiv0\pmod3`$. O val
 
 **Nível 3: demonstração**
 
-8. Dê uma relação simétrica e transitiva que não seja reflexiva, e ache o erro em: "de $`a\sim b`$ vem $`b\sim a`$; logo $`a\sim a`$".
+8. Dê uma relação simétrica e transitiva que não seja reflexiva, e ache o erro em: de $`a\sim b`$ vem $`b\sim a`$; logo $`a\sim a`$.
 9. Prove que, se $`p`$ é primo, $`x^2=\bar1`$ em $`\mathbb Z_p`$ só tem as soluções $`\bar1`$ e $`-\bar1`$.
 10. Prove que $`n`$ e a soma de seus algarismos estão na mesma classe em $`\mathbb Z_9`$, e conclua que somar algarismos repetidamente leva, para $`n>0`$ não múltiplo de 9, ao resto por 9.
 

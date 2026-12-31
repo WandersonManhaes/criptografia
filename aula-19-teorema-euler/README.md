@@ -78,7 +78,7 @@ O produto $`r_1\cdots r_t`$ é primo com $`n`$ e pode ser cancelado. $`\blacksqu
 
 ### Consequências
 
-- **Expoentes se reduzem módulo $`\varphi(n)`$**, se $`\text{mdc}(a,n)=1`$.
+- **Expoentes se reduzem** módulo $`\varphi(n)`$, se $`\text{mdc}(a,n)=1`$.
 - **Inversa:** $`a^{-1}\equiv a^{\varphi(n)-1}\pmod n`$.
 
 **Cuidado.** $`\varphi(n)`$ nem sempre é o **menor** expoente que dá 1. Módulo 8, $`\varphi(8)=4`$, mas $`a^2\equiv1`$ para todo $`a`$ ímpar.

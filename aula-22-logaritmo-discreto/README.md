@@ -55,7 +55,7 @@ Módulo 13, com base 2:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | $`\text{ind}_2(b)`$ | 0 | 1 | 4 | 2 | 9 | 5 | 11 | 3 | 8 | 10 | 7 | 6 |
 
-As propriedades lembram as dos logaritmos, com as contas **módulo $`p-1`$**:
+As propriedades lembram as dos logaritmos, com as contas feitas **em outro módulo**, $`p-1`$:
 
 ```math
 \text{ind}(bc)\equiv\text{ind}(b)+\text{ind}(c),\qquad\text{ind}(b^k)\equiv k\,\text{ind}(b)\pmod{p-1}.
@@ -89,7 +89,7 @@ Taher ElGamal (1985) transformou a ideia em cifra.
 
 **Funciona** porque $`c_1^a\equiv g^{ka}\equiv A^k`$.
 
-Com $`k`$ novo a cada vez, a mesma mensagem tem cifras diferentes. O preço é a cifra ter o dobro do tamanho. **Nunca repita $`k`$** (Questão 9).
+Com $`k`$ novo a cada vez, a mesma mensagem tem cifras diferentes. O preço é a cifra ter o dobro do tamanho. **Nunca repita** o valor de $`k`$ (Questão 9).
 
 O padrão de assinatura DSA e a criptografia de **curvas elípticas** seguem a mesma linha. Nas curvas, troca-se $`\mathbb Z_p^{\ast}`$ por outro grupo, em que o logaritmo é ainda mais difícil, e chaves de 256 bits bastam. É o que protege a maior parte das conexões da internet hoje.
 

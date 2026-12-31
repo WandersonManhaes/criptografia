@@ -17,7 +17,7 @@ Ao final desta aula, você deve ser capaz de:
 
 $`b`$ é uma **inversa** de $`a`$ módulo $`n`$ se $`ab\equiv1\pmod n`$. Escrevemos $`b\equiv a^{-1}\pmod n`$.
 
-"Dividir por $`a`$" passa a ser "multiplicar por $`a^{-1}`$". Módulo 7, $`3^{-1}=5`$, pois $`15\equiv1`$. Não há frações.
+Dividir por $`a`$ passa a ser multiplicar por $`a^{-1}`$. Módulo 7, $`3^{-1}=5`$, pois $`15\equiv1`$. Não há frações.
 
 ### Teorema 1
 
@@ -75,7 +75,7 @@ A chave é um par $`(a,k)`$, e
 c\equiv am+k\pmod{26},\qquad m\equiv a^{-1}(c-k)\pmod{26}.
 ```
 
-Para decifrar, é preciso que $`a^{-1}`$ exista: **$`\text{mdc}(a,26)=1`$**. Os valores possíveis são 1, 3, 5, 7, 9, 11, 15, 17, 19, 21, 23 e 25. São 12, e o total de chaves é $`12\cdot26=312`$.
+Para decifrar, é preciso que $`a^{-1}`$ exista: $`\text{mdc}(a,26)=1`$. Os valores possíveis são 1, 3, 5, 7, 9, 11, 15, 17, 19, 21, 23 e 25. São 12, e o total de chaves é $`12\cdot26=312`$.
 
 Se $`\text{mdc}(a,26)=d>1`$, letras diferentes têm a mesma cifra. Com $`a=2`$ e $`k=0`$, $`A=0`$ e $`N=13`$ viram, ambas, $`A`$. O destinatário não tem como saber qual era.
 

@@ -39,7 +39,7 @@ x\equiv a_1\pmod{m_1},\quad\dots,\quad x\equiv a_k\pmod{m_k}
 x=a_1M_1y_1+a_2M_2y_2+\cdots+a_kM_ky_k .
 ```
 
-Módulo $`m_i`$, todas as parcelas somem, exceto a $`i`$-ésima, porque $`m_i`$ divide $`M_j`$ para $`j\neq i`$. Sobra $`a_iM_iy_i\equiv a_i`$.
+Módulo $`m_i`$, todas as parcelas somem, exceto a de índice $`i`$, porque $`m_i`$ divide $`M_j`$ para $`j\neq i`$. Sobra $`a_iM_iy_i\equiv a_i`$.
 
 *Unicidade.* Se $`x`$ e $`x'`$ são soluções, cada $`m_i`$ divide $`x-x'`$. Como são primos entre si dois a dois, o produto $`M`$ divide $`x-x'`$ (Aula 12, Questão 9). $`\blacksquare`$
 
