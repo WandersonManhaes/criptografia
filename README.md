@@ -22,10 +22,10 @@ Curso em 22 aulas. A primeira parte apresenta os conceitos e a história da crip
 
 | Aula | Assunto |
 |---|---|
-| 10 | Divisibilidade e números primos |
-| 11 | Algoritmo da divisão, mdc e mmc |
-| 12 | Algoritmo de Euclides |
-| 13 | Crivo de Eratóstenes e distribuição dos primos |
+| 10 | [Divisibilidade e números primos](aula-10-numeros-primos) |
+| 11 | [Algoritmo da divisão, mdc e mmc](aula-11-algoritmo-divisao) |
+| 12 | [Algoritmo de Euclides](aula-12-algoritmo-euclides) |
+| 13 | [Crivo de Eratóstenes e distribuição dos primos](aula-13-crivo-primos) |
 | 14 | Aritmética modular: congruências |
 | 15 | Operações com classes de congruência |
 | 16 | Divisão modular |

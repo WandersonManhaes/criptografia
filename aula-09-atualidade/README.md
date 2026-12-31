@@ -177,4 +177,4 @@ $`\sqrt{2^{128}}=2^{64}`$. Por isso, para proteção de longo prazo, recomendam-
 
 [`aula09.py`](aula09.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 8](../aula-08-seculo-xx) | [Início](../README.md)
+[Aula 8](../aula-08-seculo-xx) | [Início](../README.md) | [Aula 10](../aula-10-numeros-primos)

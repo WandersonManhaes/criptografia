@@ -65,7 +65,7 @@ ax.bar(range(1, 16), medias, color=["tab:red" if n % 5 == 0 else "tab:blue" for 
 ax.axhline(0.078, color="gray", ls="--", lw=1.3)
 ax.axhline(1 / 26, color="gray", ls=":", lw=1.3)
 ax.text(0.3, 0.0795, "português (0,078)", fontsize=10)
-ax.text(0.3, 0.0395, "acaso (0,038)", fontsize=10, bbox={"fc": "white", "ec": "none", "alpha": 0.8, "pad": 1})
+ax.text(0.3, 0.0465, "acaso (0,038, pontilhado)", fontsize=10)
 ax.set(xlabel="tamanho suposto da chave", ylabel="índice de coincidência médio", xticks=range(1, 16), ylim=(0, 0.095))
 
 fig1.savefig(Path(__file__).with_name("figura-1.png"), dpi=120, bbox_inches="tight")
